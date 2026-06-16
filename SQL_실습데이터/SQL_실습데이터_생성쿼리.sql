@@ -30,7 +30,6 @@ INSERT INTO staff VALUES('B004','신승민','M','2000-03-03','마케팅팀','사원')
 ■ apparel_product_info : 의류 제품에 대한 정보
 ■ 방법 : CREATE부터 INSERT INTO의 마지막줄까지 드래그 후 실행(단축키F5)시켜주세요.
 ************************************************************/
-
 CREATE TABLE apparel_product_info
 (
   product_id    VARCHAR(10),
@@ -44,7 +43,8 @@ INSERT INTO apparel_product_info VALUES('JK_23FW_01','아우터','재킷','블랙 트위�
 INSERT INTO apparel_product_info VALUES('JK_23FW_02','아우터','재킷','헤링본 울 재킷',100000)
 INSERT INTO apparel_product_info VALUES('CD_23FW_03','아우터','카디건','캐시미어 카디건',40000)
 INSERT INTO apparel_product_info VALUES('BL_22SS_04','상의','블라우스','스트라이프 블라우스',35000)
-INSERT INTO apparel_product_info VALUES('SK_22SS_05','하의','치마','플레어 스커트',40000)
+INSERT INTO apparel_product_info VALUES('SK_23SS_05','하의','치마','플레어 스커트',40000)
+INSERT INTO apparel_product_info VALUES('OP_22SS_05','원피스',NULL,'데님 원피스',55000)
 
 -- SELECT  * FROM apparel_product_info
 
