@@ -6,6 +6,8 @@
 ■ staff : 임직원에 대한 정보
 ■ 방법 : CREATE부터 INSERT INTO의 마지막줄까지 드래그 후 실행(단축키F5)시켜주세요.
 ************************************************************/
+USE sql_study;
+GO
 
 CREATE TABLE staff
 (
@@ -21,9 +23,6 @@ INSERT INTO staff VALUES('A001','권지수','F','1988-02-03','HR팀','과장')
 INSERT INTO staff VALUES('A002','이철희','M','1995-10-23','HR팀','사원')
 INSERT INTO staff VALUES('B003','김미나','F','1997-11-08','마케팅팀','대리')
 INSERT INTO staff VALUES('B004','신승민','M','2000-03-03','마케팅팀','사원')
-
--- SELECT  * FROM staff
-
 
 
 /***********************************************************
